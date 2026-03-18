@@ -1,7 +1,11 @@
 # 4-DOF Robotic Arm using ESP32
 
-A Wi-Fi enabled robotic arm controlled via a web-based interface using ESP32. The system supports real-time control of multiple servo motors along with motion recording and playback functionality.
 
+A Wi-Fi enabled robotic arm controlled via a web-based interface using ESP32. The system supports real-time control of multiple servo motors along with motion recording and playback functionality.
+---
+## 🎥 Demo Video
+
+[Watch Demo](https://drive.google.com/file/d/1EeTPmgpKG-ZNriyewNt8K1q5Crh4AA-5/view?usp=sharing)
 ---
 
 ##  Features
